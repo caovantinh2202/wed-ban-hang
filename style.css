@@ -1,0 +1,295 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ff5722;
+    color: white;
+    padding: 15px 30px;
+}
+
+.search {
+    width: 400px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.logout-btn {
+    background: #fff;
+    color: #ff5722;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* MENU */
+.menu {
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    gap: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #ff5722;
+}
+
+/* LAYOUT CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column; /* Quan trọng: Xếp dọc các khối con */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px; /* Khoảng cách giữa sản phẩm và giỏ hàng */
+}
+
+/* PRODUCT GRID */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Tự động xuống dòng khi màn hình nhỏ */
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+}
+
+.product p {
+    color: #ff5722;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.product button {
+    background: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+/* CART SECTION */
+.cart {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+.cart h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #f5f5f5;
+    padding-bottom: 10px;
+}
+
+.cart-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.pay {
+    flex: 2;
+    background: #4caf50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.clear-cart {
+    flex: 1;
+    background: #ddd;
+    color: #333;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.pay:hover { background: #45a049; }
+.clear-cart:hover { background: #ccc; }
+/* ===== BACKGROUND ĐỘNG ===== */
+.login-body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+
+    background: linear-gradient(-45deg, #ff6a00, #ee0979, #00c6ff, #0072ff);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+}
+
+/* ANIMATION BACKGROUND */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== LOGIN BOX ===== */
+.login-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 16px;
+    width: 320px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+
+    animation: fadeUp 0.8s ease;
+}
+
+/* HIỆU ỨNG HIỆN */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* TITLE */
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* INPUT */
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.login-box input:focus {
+    border-color: #ff6a00;
+    box-shadow: 0 0 8px rgba(255,106,0,0.5);
+    transform: scale(1.03);
+}
+
+/* BUTTON */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ERROR */
+#error {
+    margin-top: 10px;
+    color: red;
+    font-size: 13px;
+}
+.checkout-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #00c853;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  padding: 10px 20px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.popup.show {
+  opacity: 1;
+}

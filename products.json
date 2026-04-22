@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Áo thun",
+    "price": 120,
+   "img": "img/aothun.jsp"
+  },
+  {
+    "id": 2,
+    "name": "Quần jean",
+    "price": 250,
+    "img": "img/quan jean.jsp"
+  },
+  {
+    "id": 3,
+    "name": "Giày sneaker",
+    "price": 500,
+    "img": "img/Giày sneaker.jsp"
+  },
+  {
+    "id": 4,
+    "name": "Áo hoodie",
+    "price": 300,
+    "img": "img/Áo hoodie.jsp"
+  },
+  {
+    "id": 5,
+    "name": "Balo",
+    "price": 200,
+    "img": "img/balo.jsp"
+  },
+  {
+    "id": 6,
+    "name": "Tai nghe",
+    "price": 450,
+    "img": "img/tai nghe.jsp"
+  }
+]

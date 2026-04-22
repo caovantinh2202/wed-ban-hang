@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1> Shop của Tính</h1>
+
+    <!-- SEARCH -->
+    <input type="text" id="search" placeholder="Tìm sản phẩm..." onkeyup="searchProduct()">
+
+    <!-- USER -->
+    <div>
+         Xin chào <span id="display-name"></span>
+        <button onclick="logout()">Đăng xuất</button>
+    </div>
+</header>
+
+<div class="container">
+    <!-- PRODUCTS -->
+    <div id="product-list" class="products"></div>
+
+    <!-- CART -->
+    <div class="cart">
+        <h3> Giỏ hàng</h3>
+        <div id="cart"></div>
+        <h4 id="total"></h4>
+
+        <button onclick="clearCart()">Xóa giỏ</button>
+        <button class="checkout-btn" onclick="checkout()">Thanh toán</button>
+    </div>
+</div>
+
+<!-- ===== MODAL THANH TOÁN ===== -->
+<div id="checkout-modal" class="modal">
+  <div class="modal-content">
+    <h2> Thanh toán</h2>
+
+    <input type="text" id="fullname" placeholder="Họ tên">
+    <input type="text" id="phone" placeholder="Số điện thoại">
+    <input type="text" id="address" placeholder="Địa chỉ">
+
+    <select id="payment">
+      <option value="cod">Thanh toán khi nhận hàng</option>
+      <option value="bank">Chuyển khoản</option>
+    </select>
+
+    <h3 id="checkout-total"></h3>
+
+    <button onclick="confirmCheckout()">Xác nhận</button>
+    <button class="close-btn" onclick="closeCheckout()">Hủy</button>
+  </div>
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="popup"> Đặt hàng thành công!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
